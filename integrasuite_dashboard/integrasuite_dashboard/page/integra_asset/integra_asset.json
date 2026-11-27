@@ -1,0 +1,9 @@
+{
+  "doctype": "Page",
+  "name": "integra-asset",
+  "page_name": "integra-asset",
+  "title": "Asset",
+  "module": "Integrasuite Dashboard",
+  "standard": "Yes",
+  "roles": []
+}

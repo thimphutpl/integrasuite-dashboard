@@ -1,0 +1,9 @@
+{
+  "doctype": "Page",
+  "name": "integra-budget",
+  "page_name": "integra-budget",
+  "title": "Budget",
+  "module": "Integrasuite Dashboard",
+  "standard": "Yes",
+  "roles": []
+}

@@ -1,0 +1,19 @@
+{
+  "doctype": "Page",
+  "name": "integra-accounting",
+  "page_name": "integra-accounting",
+  "title": "Accounting",
+  "module": "Integrasuite Dashboard",
+  "standard": "Yes",
+  "roles": [
+    {
+      "role": "System Manager"
+    },
+    {
+      "role": "Accounts Manager"
+    },
+    {
+      "role": "Accounts User"
+    }
+  ]
+}

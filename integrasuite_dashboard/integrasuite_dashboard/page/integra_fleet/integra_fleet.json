@@ -1,0 +1,9 @@
+{
+  "doctype": "Page",
+  "name": "integra-fleet",
+  "page_name": "integra-fleet",
+  "title": "Fleet",
+  "module": "Integrasuite Dashboard",
+  "standard": "Yes",
+  "roles": []
+}

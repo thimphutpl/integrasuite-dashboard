@@ -1,0 +1,9 @@
+{
+  "doctype": "Page",
+  "name": "integra-dashboards",
+  "page_name": "integra-dashboards",
+  "title": "IntegraSuite Dashboards",
+  "module": "Integrasuite Dashboard",
+  "standard": "Yes",
+  "roles": []
+}

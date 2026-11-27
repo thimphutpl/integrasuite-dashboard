@@ -1,0 +1,13 @@
+{
+  "doctype": "Page",
+  "name": "integra-buying",
+  "page_name": "integra-buying",
+  "title": "Buying",
+  "module": "Integrasuite Dashboard",
+  "standard": "Yes",
+  "roles": [
+    {"role": "System Manager"},
+    {"role": "Purchase Manager"},
+    {"role": "Purchase User"}
+  ]
+}

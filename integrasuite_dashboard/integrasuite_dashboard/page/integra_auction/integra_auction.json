@@ -1,0 +1,9 @@
+{
+  "doctype": "Page",
+  "name": "integra-auction",
+  "page_name": "integra-auction",
+  "title": "Auction",
+  "module": "Integrasuite Dashboard",
+  "standard": "Yes",
+  "roles": []
+}
