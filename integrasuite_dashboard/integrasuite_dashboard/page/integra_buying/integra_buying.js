@@ -13,15 +13,12 @@ frappe.pages["integra-buying"].on_page_load = function (wrapper) {
         ["Purchase Orders", "Purchase Order"],
         ["Purchase Receipts", "Purchase Receipt"],
         ["Purchase Invoices", "Purchase Invoice"],
-        ["Request for Quotation", "Request for Quotation"],
-        ["Supplier Quotation", "Supplier Quotation"]
     ];
 
     const actions = [
         ["Purchase Order", "Create PO", "Purchase Order", "cart", "blue"],
         ["Purchase Receipt", "Record receipt", "Purchase Receipt", "check", "green"],
         ["Purchase Invoice", "Record invoice", "Purchase Invoice", "file", "orange"],
-        ["Request for Quotation", "Create RFQ", "Request for Quotation", "mail", "teal"],
         ["Supplier", "Create supplier", "Supplier", "users", "purple"]
     ];
 
